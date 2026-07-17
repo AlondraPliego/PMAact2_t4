@@ -66,6 +66,7 @@ _![Formulario vacío](img/formEmpty.png)_
 _![Formulario enviado](img/formSend.png)_
 
 **Datos almacenados localmente**
+
 _![Corroborar datos](img/elementNuevo.png)_
 
 
