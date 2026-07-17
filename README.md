@@ -24,8 +24,7 @@ Que el estudiante comprenda el patrón MVC en Spring Boot usando Thymeleaf para 
 
 ## Despliegue
 - **Proyecto desplegado en VPS (Actividad 2):** http://165.22.6.118:8086/albumes/lista
-- **Confirmación Actividad 1 sigue activa:** el proyecto de la Actividad 1 sigue corriendo en su puerto original (8083), sin modificaciones, funcionando en paralelo con esta Actividad 2 en el puerto 8086.
-- http://165.22.6.118:8083/index
+- **Confirmación Actividad 1 sigue activa:** el proyecto de la Actividad 1 sigue corriendo en su puerto original (8083), sin modificaciones, funcionando en paralelo con esta Actividad 2 en el puerto 8086: http://165.22.6.118:8083/index
 
 ## DTO
 Para la realización del proyecto opte por crear un DTO sobre Albumes que maneja los siguientes atributos:
@@ -65,6 +64,9 @@ _![Formulario vacío](img/formEmpty.png)_
 **Formulario después de enviarlo (mensaje de confirmación):**
 
 _![Formulario enviado](img/formSend.png)_
+
+**Datos almacenados localmente**
+
 _![Corroborar datos](img/elementNuevo.png)_
 
 
@@ -82,6 +84,9 @@ _![Detalle de álbum](/img/Detalles.png)_
 Endpoint REST que recibe un objeto `AlbumDTO` vía `@RequestBody` y regresa JSON.
 
 _![Petición POST en Postman](img/PostmanPrueba.png)_
+
+**Codigo implementado**
+
 _![DTO](img/CodePost.png)_
 
 ## Links endpoints GET
@@ -95,7 +100,7 @@ _![DTO](img/CodePost.png)_
 
 - http://165.22.6.118:8086/api/albumes/solicitud
 
-### Formato para probarlo
+### Formato para probar el envio de la solicitud
 
 ```json
 {
