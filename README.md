@@ -86,6 +86,7 @@ Endpoint REST que recibe un objeto `AlbumDTO` vía `@RequestBody` y regresa JSON
 _![Petición POST en Postman](img/PostmanPrueba.png)_
 
 **Codigo implementado**
+
 _![DTO](img/CodePost.png)_
 
 ## Links endpoints GET
