@@ -2,18 +2,23 @@ package com.pmact2_t4.springboot_aplicattions.controllers;
 import java.util.HashMap;
 import java.util.Map;
 import org.springframework.web.bind.annotation.GetMapping;
+import org.springframework.web.bind.annotation.RequestMapping;
+import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.RequestMethod;
+import com.pmact2_t4.springboot_aplicattions.models.empleados;
+import com.pmact2_t4.springboot_aplicattions.models.dto.ClaseDTO;
 
 @RestController
+@RequestMapping("/api")
 public class EmploRestController {
 
-    @GetMapping("/detalles_info2")
+    @GetMapping(path= "/detalles_info2")
 
-  public Map<String, Object> detalles_info2() {
-    Map<String, Object> respuesta = new HashMap<>();
-     respuesta.put("Titulo", "Servidor en linea");
-      respuesta.put("Servidor", "PMAact1_t4");
-      respuesta.put("IP", "192.168.1.1");
-    return respuesta;
+  public ClaseDTO detalles_info2() {
+         ClaseDTO usuario1 = new ClaseDTO();
+         usuario1.setTitulo("Administrador");
+         usuario1.setUsuario("PMAct2_t4");
+    return usuario1;
   }
 }

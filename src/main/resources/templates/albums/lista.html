@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Lista de Álbumes</title>
+</head>
+<body>
+    <h1>Álbumes</h1>
+    <p th:text="'Proyecto: ' + ${nombreProyecto}"></p>
+
+    <p th:if="${error}" th:text="${error}" style="color:red;"></p>
+
+    <form th:action="@{/albumes/filtrar}" method="get">
+    <label for="genero">Filtrar por género:</label>
+    <input type="text" id="genero" name="genero" placeholder="Ej: Kpop, Rap, Pop, Balada">
+    <button type="submit">Filtrar</button>
+</form>
+
+    <br>
+
+    <table border="1" cellpadding="8">
+        <thead>
+            <tr>
+                <th>#</th>
+                <th>Título</th>
+                <th>Artista</th>
+                <th>Género</th>
+                <th>Año</th>
+                <th>Canciones</th>
+                <th>Detalle</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr th:each="album, iterStat : ${albumes}">
+                <td th:text="${iterStat.index}"></td>
+                <td th:text="${album.titulo}"></td>
+                <td th:text="${album.artista}"></td>
+                <td th:text="${album.genero}"></td>
+                <td th:text="${album.anio}"></td>
+                <td th:text="${album.num_canciones}"></td>
+                <td>
+                    <a th:href="@{/albumes/detalle/{id}(id=${album.id})}">Ver</a>
+                </td>
+            </tr>
+        </tbody>
+    </table>
+
+    <br>
+    <a th:href="@{/albumes/añadir}">Agregar nuevo álbum</a>
+</body>
+</html>

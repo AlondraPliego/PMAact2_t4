@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Nuevo Álbum</title>
+</head>
+<body>
+    <h1>Agregar Nuevo Álbum</h1>
+
+    <p th:if="${mensaje}" th:text="${mensaje}" style="color:green;"></p>
+
+    <form th:action="@{/albumes/añadir}" th:object="${album}" method="post">
+        <label>ID:</label>
+        <input type="text" th:field="*{id}"><br><br>
+        <label>Título:</label>
+        <input type="text" th:field="*{titulo}"><br><br>
+
+        <label>Artista:</label>
+        <input type="text" th:field="*{artista}"><br><br>
+
+        <label>Género:</label>
+        <input type="text" th:field="*{genero}"><br><br>
+
+        <label>Canción principal:</label>
+        <input type="text" th:field="*{cancion_principal}"><br><br>
+
+        <label>Año:</label>
+        <input type="number" th:field="*{anio}"><br><br>
+
+        <label>Número de canciones:</label>
+        <input type="number" th:field="*{num_canciones}"><br><br>
+
+        <button type="submit">Guardar</button>
+    </form>
+
+    <a th:href="@{/albumes/lista}">Volver a la lista</a>
+</body>
+</html>

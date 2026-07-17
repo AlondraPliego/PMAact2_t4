@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Detalle de Álbum</title>
+</head>
+<body>
+    <h1>Detalle del Álbum</h1>
+    <p th:text="'Proyecto: ' + ${nombreProyecto}"></p>
+
+    <ul>
+        <li th:text="'Título: ' + ${album.titulo}"></li>
+        <li th:text="'Artista: ' + ${album.artista}"></li>
+        <li th:text="'Género: ' + ${album.genero}"></li>
+        <li th:text="'Canción principal: ' + ${album.cancion_principal}"></li>
+        <li th:text="'Año: ' + ${album.anio}"></li>
+        <li th:text="'Número de canciones: ' + ${album.num_canciones}"></li>
+    </ul>
+
+    <a th:href="@{/albumes/lista}">Volver a la lista</a>
+</body>
+</html>
